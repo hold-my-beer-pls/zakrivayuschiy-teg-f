@@ -205,8 +205,9 @@
 }
 
 .card__icon-button {
-  display: grid;
-  place-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   inline-size: 39px;
   block-size: 38px;
   border: 2px solid transparent;
@@ -226,6 +227,7 @@
 
 .like-icon {
   display: block;
+  flex-shrink: 0;
   overflow: visible;
   transform-origin: center;
 }
@@ -244,7 +246,6 @@
   display: none;
   inline-size: 353px;
   max-inline-size: calc(100% - 34px);
-  max-block-size: calc(100% - 40px);
   margin: auto;
   border: 2px solid var(--accent-color, #000);
   padding: 28px;
